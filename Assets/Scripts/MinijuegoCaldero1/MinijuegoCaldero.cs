@@ -198,7 +198,11 @@ public class MinijuegoCaldero : MonoBehaviour
 
     void RegresarAlTaller()
     {
-        SceneManager.LoadScene(nombreEscenaPrincipal);
+        string escenaDestino = string.IsNullOrEmpty(DatosJuego.escenaRetornoMinijuego)
+            ? nombreEscenaPrincipal
+            : DatosJuego.escenaRetornoMinijuego;
+
+        SceneManager.LoadScene(escenaDestino);
     }
 
     void OnDestroy()

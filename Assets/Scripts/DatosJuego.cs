@@ -4,6 +4,9 @@ public static class DatosJuego
     public static bool pocionTerminadaConExito = false;
     public static bool volviendoDelMinijuego = false;
 
+    public static string escenaRetornoMinijuego = "JuegoPrincipal";
+    public static bool volviendoDelCalderoEnTutorial = false;
+
     public static string pocionListaParaEntregar = "";
     public static bool hayPocionLista = false;
 
