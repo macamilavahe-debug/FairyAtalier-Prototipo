@@ -1,0 +1,585 @@
+fileFormatVersion: 2
+guid: 5bd058752b09325449beef20f383c94c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6521080938134306615
+    second: CucharaDeBarra_0
+  - first:
+      213: 6323156444458655860
+    second: CucharaDeBarra_1
+  - first:
+      213: 8540702364893290421
+    second: CucharaDeBarra_2
+  - first:
+      213: -7631048362407810114
+    second: CucharaDeBarra_3
+  - first:
+      213: -8236982948506998152
+    second: CucharaDeBarra_4
+  - first:
+      213: -1853846996683001236
+    second: CucharaDeBarra_5
+  - first:
+      213: -4716642007661295830
+    second: CucharaDeBarra_6
+  - first:
+      213: 2204594961164769935
+    second: CucharaDeBarra_7
+  - first:
+      213: 1641491246255608766
+    second: CucharaDeBarra_8
+  - first:
+      213: 5929841300987316868
+    second: CucharaDeBarra_9
+  - first:
+      213: 8462702306753948787
+    second: CucharaDeBarra_10
+  - first:
+      213: -6121603957381686210
+    second: CucharaDeBarra_11
+  - first:
+      213: -70780928427216764
+    second: CucharaDeBarra_12
+  - first:
+      213: 9117977946588324752
+    second: CucharaDeBarra_13
+  - first:
+      213: 2989941282582568044
+    second: CucharaDeBarra_14
+  - first:
+      213: 2835019731470969712
+    second: CucharaDeBarra_15
+  - first:
+      213: 3951082688754345816
+    second: CucharaDeBarra_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CucharaDeBarra_0
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 900
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ff01520988f7a50800000000000000
+      internalID: 6521080938134306615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_1
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 924
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4702e23e84d50c750800000000000000
+      internalID: 6323156444458655860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 47
+        width: 2150
+        height: 1017
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf9dcfdc8ba68670800000000000000
+      internalID: 8540702364893290421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 842
+        width: 53
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb2bd602f1191690800000000000000
+      internalID: -7631048362407810114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_4
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 880
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a6a4556ab50bd80800000000000000
+      internalID: -8236982948506998152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_5
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 782
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62f8c68affc546e0800000000000000
+      internalID: -1853846996683001236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_6
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 812
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27c9a8751f1b8eb0800000000000000
+      internalID: -4716642007661295830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 475
+        width: 195
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a97ddcf6b489e10800000000000000
+      internalID: 2204594961164769935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_8
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 452
+        width: 61
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb39afa679fb7c610800000000000000
+      internalID: 1641491246255608766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_9
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 376
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a0acfde370b4250800000000000000
+      internalID: 5929841300987316868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 231
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ca2f129ee817570800000000000000
+      internalID: 8462702306753948787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_11
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 200
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c93a862a1bb0ba0800000000000000
+      internalID: -6121603957381686210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_12
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 0
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4803930ee19840ff0800000000000000
+      internalID: -70780928427216764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_13
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 2
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0932e3022a0998e70800000000000000
+      internalID: 9117977946588324752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_14
+      rect:
+        serializedVersion: 2
+        x: 1767
+        y: 0
+        width: 112
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c1c9f41c76e7920800000000000000
+      internalID: 2989941282582568044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_15
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 0
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bec89dc63085720800000000000000
+      internalID: 2835019731470969712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CucharaDeBarra_16
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 2
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857e56d85c015d630800000000000000
+      internalID: 3951082688754345816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CucharaDeBarra_0: 6521080938134306615
+      CucharaDeBarra_1: 6323156444458655860
+      CucharaDeBarra_10: 8462702306753948787
+      CucharaDeBarra_11: -6121603957381686210
+      CucharaDeBarra_12: -70780928427216764
+      CucharaDeBarra_13: 9117977946588324752
+      CucharaDeBarra_14: 2989941282582568044
+      CucharaDeBarra_15: 2835019731470969712
+      CucharaDeBarra_16: 3951082688754345816
+      CucharaDeBarra_2: 8540702364893290421
+      CucharaDeBarra_3: -7631048362407810114
+      CucharaDeBarra_4: -8236982948506998152
+      CucharaDeBarra_5: -1853846996683001236
+      CucharaDeBarra_6: -4716642007661295830
+      CucharaDeBarra_7: 2204594961164769935
+      CucharaDeBarra_8: 1641491246255608766
+      CucharaDeBarra_9: 5929841300987316868
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

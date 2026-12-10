@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: e1334464cb35bdb408613dba08845489
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2008386561486184121
+    second: RatoncitoMusgoFalso_0
+  - first:
+      213: 8160233354830590016
+    second: RatoncitoMusgoFalso_1
+  - first:
+      213: -4556241435208181019
+    second: RatoncitoMusgoFalso_2
+  - first:
+      213: -7370128040055472564
+    second: RatoncitoMusgoFalso_3
+  - first:
+      213: 2575509297316996400
+    second: RatoncitoMusgoFalso_4
+  - first:
+      213: 1177692948375467104
+    second: RatoncitoMusgoFalso_5
+  - first:
+      213: 8938433284027468879
+    second: RatoncitoMusgoFalso_6
+  - first:
+      213: -8802122217842184753
+    second: RatoncitoMusgoFalso_7
+  - first:
+      213: 1981171394841453454
+    second: RatoncitoMusgoFalso_8
+  - first:
+      213: -6727907497578247111
+    second: RatoncitoMusgoFalso_9
+  - first:
+      213: -5067043698712507109
+    second: RatoncitoMusgoFalso_10
+  - first:
+      213: -4668890007463361459
+    second: RatoncitoMusgoFalso_11
+  - first:
+      213: 5349739976811980204
+    second: RatoncitoMusgoFalso_12
+  - first:
+      213: -8924285003325273367
+    second: RatoncitoMusgoFalso_13
+  - first:
+      213: -6455498968069695838
+    second: RatoncitoMusgoFalso_14
+  - first:
+      213: 3353623786770583481
+    second: RatoncitoMusgoFalso_15
+  - first:
+      213: 283297124233786420
+    second: RatoncitoMusgoFalso_16
+  - first:
+      213: -4070130223659881246
+    second: RatoncitoMusgoFalso_17
+  - first:
+      213: -4681284476482885844
+    second: RatoncitoMusgoFalso_18
+  - first:
+      213: -2027451829581229046
+    second: RatoncitoMusgoFalso_19
+  - first:
+      213: 1319131560130046369
+    second: RatoncitoMusgoFalso_20
+  - first:
+      213: 1853969532695337710
+    second: RatoncitoMusgoFalso_21
+  - first:
+      213: -5541414046592112277
+    second: RatoncitoMusgoFalso_22
+  - first:
+      213: -6211373731953939903
+    second: RatoncitoMusgoFalso_23
+  - first:
+      213: -8739994844132735112
+    second: RatoncitoMusgoFalso_24
+  - first:
+      213: 5938378015883506488
+    second: RatoncitoMusgoFalso_25
+  - first:
+      213: -1581553827879300546
+    second: RatoncitoMusgoFalso_26
+  - first:
+      213: 577475254944505352
+    second: RatoncitoMusgoFalso_27
+  - first:
+      213: -7052765357686869045
+    second: RatoncitoMusgoFalso_28
+  - first:
+      213: -1075348914615738128
+    second: RatoncitoMusgoFalso_29
+  - first:
+      213: 7507222468530455320
+    second: RatoncitoMusgoFalso_30
+  - first:
+      213: 2005816697813602362
+    second: RatoncitoMusgoFalso_31
+  - first:
+      213: 7341267426856643159
+    second: RatoncitoMusgoFalso_32
+  - first:
+      213: 449269574499313709
+    second: RatoncitoMusgoFalso_33
+  - first:
+      213: 8100163776664309907
+    second: RatoncitoMusgoFalso_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 648
+        width: 28
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be5d01dfe83fdb10800000000000000
+      internalID: 2008386561486184121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 657
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040b8fe5009fe3170800000000000000
+      internalID: 8160233354830590016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_2
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 547
+        width: 372
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea108ffd8af4c0c0800000000000000
+      internalID: -4556241435208181019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_3
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 649
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ef85f989b08b990800000000000000
+      internalID: -7370128040055472564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_4
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 657
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035ab4e6f0c0eb320800000000000000
+      internalID: 2575509297316996400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 534
+        width: 375
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064f6623f71085010800000000000000
+      internalID: 1177692948375467104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_6
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 648
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c4cf6c6b1bb0c70800000000000000
+      internalID: 8938433284027468879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_7
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 657
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd61ff7a7498d580800000000000000
+      internalID: -8802122217842184753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_8
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 514
+        width: 377
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83a0bc03e88e7b10800000000000000
+      internalID: 1981171394841453454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_9
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 648
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c4925e6cba1a2a0800000000000000
+      internalID: -6727907497578247111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_10
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 657
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d0cd43a9e3ea9b0800000000000000
+      internalID: -5067043698712507109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_11
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 515
+        width: 373
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4486c96645c43fb0800000000000000
+      internalID: -4668890007463361459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_12
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 633
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5a59e2a281e3a40800000000000000
+      internalID: 5349739976811980204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_13
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 633
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea83768212962480800000000000000
+      internalID: -8924285003325273367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_14
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 633
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a61e4824e57966a0800000000000000
+      internalID: -6455498968069695838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_15
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 633
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bfc2c8d0177a8e20800000000000000
+      internalID: 3353623786770583481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_16
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 511
+        width: 146
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43438d7cb397ee300800000000000000
+      internalID: 283297124233786420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_17
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 514
+        width: 157
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eceb25402ef387c0800000000000000
+      internalID: -4070130223659881246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_18
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 206
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27efa6329cb80fb0800000000000000
+      internalID: -4681284476482885844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_19
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 215
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04589a8d4b0dd3e0800000000000000
+      internalID: -2027451829581229046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_20
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 73
+        width: 377
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9ee853a2f7e4210800000000000000
+      internalID: 1319131560130046369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_21
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 206
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eead3bc977f9ab910800000000000000
+      internalID: 1853969532695337710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_22
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 215
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b696487c841f813b0800000000000000
+      internalID: -5541414046592112277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_23
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 75
+        width: 377
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a61b30084ccc9a0800000000000000
+      internalID: -6211373731953939903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_24
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 206
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87709b8eefc45b680800000000000000
+      internalID: -8739994844132735112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_25
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 215
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833b9b2b75b596250800000000000000
+      internalID: 5938378015883506488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_26
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 73
+        width: 377
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3258184c213d0ae0800000000000000
+      internalID: -1581553827879300546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_27
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 206
+        width: 28
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e9b8d4faa930800800000000000000
+      internalID: 577475254944505352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_28
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 215
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3b4ea364b8f1e90800000000000000
+      internalID: -7052765357686869045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_29
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 93
+        width: 372
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f02abe0cd79311f0800000000000000
+      internalID: -1075348914615738128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_30
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 191
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813c6966f030f2860800000000000000
+      internalID: 7507222468530455320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_31
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 191
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a301abdc8a716db10800000000000000
+      internalID: 2005816697813602362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_32
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 191
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75aafea34db61e560800000000000000
+      internalID: 7341267426856643159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_33
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 191
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d282c643c402c3600800000000000000
+      internalID: 449269574499313709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RatoncitoMusgoFalso_34
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 73
+        width: 152
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3901092d900996070800000000000000
+      internalID: 8100163776664309907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RatoncitoMusgoFalso_0: 2008386561486184121
+      RatoncitoMusgoFalso_1: 8160233354830590016
+      RatoncitoMusgoFalso_10: -5067043698712507109
+      RatoncitoMusgoFalso_11: -4668890007463361459
+      RatoncitoMusgoFalso_12: 5349739976811980204
+      RatoncitoMusgoFalso_13: -8924285003325273367
+      RatoncitoMusgoFalso_14: -6455498968069695838
+      RatoncitoMusgoFalso_15: 3353623786770583481
+      RatoncitoMusgoFalso_16: 283297124233786420
+      RatoncitoMusgoFalso_17: -4070130223659881246
+      RatoncitoMusgoFalso_18: -4681284476482885844
+      RatoncitoMusgoFalso_19: -2027451829581229046
+      RatoncitoMusgoFalso_2: -4556241435208181019
+      RatoncitoMusgoFalso_20: 1319131560130046369
+      RatoncitoMusgoFalso_21: 1853969532695337710
+      RatoncitoMusgoFalso_22: -5541414046592112277
+      RatoncitoMusgoFalso_23: -6211373731953939903
+      RatoncitoMusgoFalso_24: -8739994844132735112
+      RatoncitoMusgoFalso_25: 5938378015883506488
+      RatoncitoMusgoFalso_26: -1581553827879300546
+      RatoncitoMusgoFalso_27: 577475254944505352
+      RatoncitoMusgoFalso_28: -7052765357686869045
+      RatoncitoMusgoFalso_29: -1075348914615738128
+      RatoncitoMusgoFalso_3: -7370128040055472564
+      RatoncitoMusgoFalso_30: 7507222468530455320
+      RatoncitoMusgoFalso_31: 2005816697813602362
+      RatoncitoMusgoFalso_32: 7341267426856643159
+      RatoncitoMusgoFalso_33: 449269574499313709
+      RatoncitoMusgoFalso_34: 8100163776664309907
+      RatoncitoMusgoFalso_4: 2575509297316996400
+      RatoncitoMusgoFalso_5: 1177692948375467104
+      RatoncitoMusgoFalso_6: 8938433284027468879
+      RatoncitoMusgoFalso_7: -8802122217842184753
+      RatoncitoMusgoFalso_8: 1981171394841453454
+      RatoncitoMusgoFalso_9: -6727907497578247111
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

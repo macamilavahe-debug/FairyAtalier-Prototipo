@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 3eca23775e2fa2b4aa50f052769dd379
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -253973242306898984
+    second: ratoncito_gris_bellota_transparente_0
+  - first:
+      213: -5809991152513823295
+    second: ratoncito_gris_bellota_transparente_1
+  - first:
+      213: -2789574736411176344
+    second: ratoncito_gris_bellota_transparente_2
+  - first:
+      213: -5472500864713462609
+    second: ratoncito_gris_bellota_transparente_3
+  - first:
+      213: 8629263904755825056
+    second: ratoncito_gris_bellota_transparente_4
+  - first:
+      213: -324735036724092237
+    second: ratoncito_gris_bellota_transparente_5
+  - first:
+      213: 2321891853732358924
+    second: ratoncito_gris_bellota_transparente_6
+  - first:
+      213: 2602157410701691146
+    second: ratoncito_gris_bellota_transparente_7
+  - first:
+      213: 1709324247943912229
+    second: ratoncito_gris_bellota_transparente_8
+  - first:
+      213: 5502653217308019804
+    second: ratoncito_gris_bellota_transparente_9
+  - first:
+      213: 7964067852763812847
+    second: ratoncito_gris_bellota_transparente_10
+  - first:
+      213: 4232742814593846815
+    second: ratoncito_gris_bellota_transparente_11
+  - first:
+      213: 1515026417993723758
+    second: ratoncito_gris_bellota_transparente_12
+  - first:
+      213: 494159099922330862
+    second: ratoncito_gris_bellota_transparente_13
+  - first:
+      213: -6641164848856965766
+    second: ratoncito_gris_bellota_transparente_14
+  - first:
+      213: 4139721990689132433
+    second: ratoncito_gris_bellota_transparente_15
+  - first:
+      213: 7203677845222939292
+    second: ratoncito_gris_bellota_transparente_16
+  - first:
+      213: 1586204876627677123
+    second: ratoncito_gris_bellota_transparente_17
+  - first:
+      213: 4191694527522757946
+    second: ratoncito_gris_bellota_transparente_18
+  - first:
+      213: 3212432620667506702
+    second: ratoncito_gris_bellota_transparente_19
+  - first:
+      213: 9062903211620118309
+    second: ratoncito_gris_bellota_transparente_20
+  - first:
+      213: 4849069580927114626
+    second: ratoncito_gris_bellota_transparente_21
+  - first:
+      213: 5895951162143947494
+    second: ratoncito_gris_bellota_transparente_22
+  - first:
+      213: 7442274633192459707
+    second: ratoncito_gris_bellota_transparente_23
+  - first:
+      213: -6075962555733260492
+    second: ratoncito_gris_bellota_transparente_24
+  - first:
+      213: -2952987243747141595
+    second: ratoncito_gris_bellota_transparente_25
+  - first:
+      213: 5654499781904945039
+    second: ratoncito_gris_bellota_transparente_26
+  - first:
+      213: -6409878568268731370
+    second: ratoncito_gris_bellota_transparente_27
+  - first:
+      213: 5477388879856805412
+    second: ratoncito_gris_bellota_transparente_28
+  - first:
+      213: 1001690400108395923
+    second: ratoncito_gris_bellota_transparente_29
+  - first:
+      213: 4903493464391069392
+    second: ratoncito_gris_bellota_transparente_30
+  - first:
+      213: -5490142294101002546
+    second: ratoncito_gris_bellota_transparente_31
+  - first:
+      213: 6952223738698609477
+    second: ratoncito_gris_bellota_transparente_32
+  - first:
+      213: -8258462312964653504
+    second: ratoncito_gris_bellota_transparente_33
+  - first:
+      213: -1702867051845503359
+    second: ratoncito_gris_bellota_transparente_34
+  - first:
+      213: 2438343210267675368
+    second: ratoncito_gris_bellota_transparente_35
+  - first:
+      213: 5620112383331561865
+    second: ratoncito_gris_bellota_transparente_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 498
+        width: 365
+        height: 333
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3d7d58ea4b97cf0800000000000000
+      internalID: -253973242306898984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 687
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd404654d3ce5fa0800000000000000
+      internalID: -5809991152513823295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_2
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 520
+        width: 363
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862dec99e807949d0800000000000000
+      internalID: -2789574736411176344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_3
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 688
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac6cb54575cd04b0800000000000000
+      internalID: -5472500864713462609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_4
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 532
+        width: 366
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a932143dcd41c770800000000000000
+      internalID: 8629263904755825056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_5
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 691
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2efe1643f4e7bf0800000000000000
+      internalID: -324735036724092237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_6
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 682
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b279cc654093020800000000000000
+      internalID: 2321891853732358924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_7
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 547
+        width: 367
+        height: 285
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a094682d068bc1420800000000000000
+      internalID: 2602157410701691146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_8
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 692
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b98acd85db8b710800000000000000
+      internalID: 1709324247943912229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_9
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 683
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c0ec362f95d5c40800000000000000
+      internalID: 5502653217308019804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_10
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 676
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe35813448d068e60800000000000000
+      internalID: 7964067852763812847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_11
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 662
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e0471f929bdba30800000000000000
+      internalID: 4232742814593846815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_12
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 663
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f29dd0084760510800000000000000
+      internalID: 1515026417993723758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_13
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 676
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4b56d451b9bd600800000000000000
+      internalID: 494159099922330862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_14
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 667
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7dd111a1c7d5d3a0800000000000000
+      internalID: -6641164848856965766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_15
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 668
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f06e3a73f337930800000000000000
+      internalID: 4139721990689132433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_16
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 492
+        width: 131
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a5dd065da98f360800000000000000
+      internalID: 7203677845222939292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_17
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 490
+        width: 134
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf82646ee4530610800000000000000
+      internalID: 1586204876627677123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_18
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 491
+        width: 133
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d51f7d6f3eb2a30800000000000000
+      internalID: 4191694527522757946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_19
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 100
+        width: 368
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0093c3c27ad49c20800000000000000
+      internalID: 3212432620667506702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_20
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 247
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f2d522476e5cd70800000000000000
+      internalID: 9062903211620118309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_21
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 238
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d1056a71b5b4340800000000000000
+      internalID: 4849069580927114626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_22
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 76
+        width: 365
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea34a80850a2d150800000000000000
+      internalID: 5895951162143947494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_23
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 245
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd46581955484760800000000000000
+      internalID: 7442274633192459707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_24
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 49
+        width: 366
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437c1f45f38ddaba0800000000000000
+      internalID: -6075962555733260492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_25
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 245
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52811365fb1e407d0800000000000000
+      internalID: -2952987243747141595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_26
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 51
+        width: 368
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fc7f2c791d87e40800000000000000
+      internalID: 5654499781904945039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_27
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 245
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ce3f437698b07a0800000000000000
+      internalID: -6409878568268731370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_28
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 223
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4262a807a28930c40800000000000000
+      internalID: 5477388879856805412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_29
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 234
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d31699c18b6ed00800000000000000
+      internalID: 1001690400108395923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_30
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 221
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deaa777355bc0440800000000000000
+      internalID: 4903493464391069392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_31
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 234
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6f2c9eba81fc3b0800000000000000
+      internalID: -5490142294101002546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_32
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 219
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5433b28e7a24b7060800000000000000
+      internalID: 6952223738698609477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_33
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 234
+        width: 30
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e7ac4184c046d80800000000000000
+      internalID: -8258462312964653504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_34
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 219
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186380340733e58e0800000000000000
+      internalID: -1702867051845503359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_35
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 51
+        width: 131
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea8d781b3cb6d120800000000000000
+      internalID: 2438343210267675368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_gris_bellota_transparente_36
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 51
+        width: 136
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981704e9f66aefd40800000000000000
+      internalID: 5620112383331561865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ratoncito_gris_bellota_transparente_0: -253973242306898984
+      ratoncito_gris_bellota_transparente_1: -5809991152513823295
+      ratoncito_gris_bellota_transparente_10: 7964067852763812847
+      ratoncito_gris_bellota_transparente_11: 4232742814593846815
+      ratoncito_gris_bellota_transparente_12: 1515026417993723758
+      ratoncito_gris_bellota_transparente_13: 494159099922330862
+      ratoncito_gris_bellota_transparente_14: -6641164848856965766
+      ratoncito_gris_bellota_transparente_15: 4139721990689132433
+      ratoncito_gris_bellota_transparente_16: 7203677845222939292
+      ratoncito_gris_bellota_transparente_17: 1586204876627677123
+      ratoncito_gris_bellota_transparente_18: 4191694527522757946
+      ratoncito_gris_bellota_transparente_19: 3212432620667506702
+      ratoncito_gris_bellota_transparente_2: -2789574736411176344
+      ratoncito_gris_bellota_transparente_20: 9062903211620118309
+      ratoncito_gris_bellota_transparente_21: 4849069580927114626
+      ratoncito_gris_bellota_transparente_22: 5895951162143947494
+      ratoncito_gris_bellota_transparente_23: 7442274633192459707
+      ratoncito_gris_bellota_transparente_24: -6075962555733260492
+      ratoncito_gris_bellota_transparente_25: -2952987243747141595
+      ratoncito_gris_bellota_transparente_26: 5654499781904945039
+      ratoncito_gris_bellota_transparente_27: -6409878568268731370
+      ratoncito_gris_bellota_transparente_28: 5477388879856805412
+      ratoncito_gris_bellota_transparente_29: 1001690400108395923
+      ratoncito_gris_bellota_transparente_3: -5472500864713462609
+      ratoncito_gris_bellota_transparente_30: 4903493464391069392
+      ratoncito_gris_bellota_transparente_31: -5490142294101002546
+      ratoncito_gris_bellota_transparente_32: 6952223738698609477
+      ratoncito_gris_bellota_transparente_33: -8258462312964653504
+      ratoncito_gris_bellota_transparente_34: -1702867051845503359
+      ratoncito_gris_bellota_transparente_35: 2438343210267675368
+      ratoncito_gris_bellota_transparente_36: 5620112383331561865
+      ratoncito_gris_bellota_transparente_4: 8629263904755825056
+      ratoncito_gris_bellota_transparente_5: -324735036724092237
+      ratoncito_gris_bellota_transparente_6: 2321891853732358924
+      ratoncito_gris_bellota_transparente_7: 2602157410701691146
+      ratoncito_gris_bellota_transparente_8: 1709324247943912229
+      ratoncito_gris_bellota_transparente_9: 5502653217308019804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

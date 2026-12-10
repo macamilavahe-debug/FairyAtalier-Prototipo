@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: c2e20dde806aeca48a30a80e91554d62
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6812112011488017556
+    second: ratoncito_bolsita_alpha_real_0
+  - first:
+      213: -6356341806152497671
+    second: ratoncito_bolsita_alpha_real_1
+  - first:
+      213: 4311294227232568561
+    second: ratoncito_bolsita_alpha_real_2
+  - first:
+      213: -79548897474603930
+    second: ratoncito_bolsita_alpha_real_3
+  - first:
+      213: 3378762285859129285
+    second: ratoncito_bolsita_alpha_real_4
+  - first:
+      213: -7388598311614443842
+    second: ratoncito_bolsita_alpha_real_5
+  - first:
+      213: -7726101411468445290
+    second: ratoncito_bolsita_alpha_real_6
+  - first:
+      213: -4618780343358646241
+    second: ratoncito_bolsita_alpha_real_7
+  - first:
+      213: -1729402246082048976
+    second: ratoncito_bolsita_alpha_real_8
+  - first:
+      213: 588225485991859807
+    second: ratoncito_bolsita_alpha_real_9
+  - first:
+      213: 6172556788907755760
+    second: ratoncito_bolsita_alpha_real_10
+  - first:
+      213: 9172228052692917153
+    second: ratoncito_bolsita_alpha_real_11
+  - first:
+      213: -1771088018639879860
+    second: ratoncito_bolsita_alpha_real_12
+  - first:
+      213: -2330556329134104540
+    second: ratoncito_bolsita_alpha_real_13
+  - first:
+      213: 6178589055312378068
+    second: ratoncito_bolsita_alpha_real_14
+  - first:
+      213: 8164002559180481663
+    second: ratoncito_bolsita_alpha_real_15
+  - first:
+      213: 3335570456047710771
+    second: ratoncito_bolsita_alpha_real_16
+  - first:
+      213: -718351487091467329
+    second: ratoncito_bolsita_alpha_real_17
+  - first:
+      213: -2653987132672844558
+    second: ratoncito_bolsita_alpha_real_18
+  - first:
+      213: -5463339413688741689
+    second: ratoncito_bolsita_alpha_real_19
+  - first:
+      213: -4338923915622801346
+    second: ratoncito_bolsita_alpha_real_20
+  - first:
+      213: 7180132820008798999
+    second: ratoncito_bolsita_alpha_real_21
+  - first:
+      213: -2077561964251151681
+    second: ratoncito_bolsita_alpha_real_22
+  - first:
+      213: 7719536092070166
+    second: ratoncito_bolsita_alpha_real_23
+  - first:
+      213: -4747956411786326753
+    second: ratoncito_bolsita_alpha_real_24
+  - first:
+      213: 5096733018758703510
+    second: ratoncito_bolsita_alpha_real_25
+  - first:
+      213: 376394504865025948
+    second: ratoncito_bolsita_alpha_real_26
+  - first:
+      213: 837981460482653513
+    second: ratoncito_bolsita_alpha_real_27
+  - first:
+      213: -2102751012243858178
+    second: ratoncito_bolsita_alpha_real_28
+  - first:
+      213: -1506167414078405096
+    second: ratoncito_bolsita_alpha_real_29
+  - first:
+      213: 2638427191837139178
+    second: ratoncito_bolsita_alpha_real_30
+  - first:
+      213: -5518035545107385443
+    second: ratoncito_bolsita_alpha_real_31
+  - first:
+      213: -5383199262427233923
+    second: ratoncito_bolsita_alpha_real_32
+  - first:
+      213: 4759784012236944013
+    second: ratoncito_bolsita_alpha_real_33
+  - first:
+      213: 7021339881258616667
+    second: ratoncito_bolsita_alpha_real_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 494
+        width: 373
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c3ae648cb798e50800000000000000
+      internalID: 6812112011488017556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_1
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 490
+        width: 378
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5c05dfdccb9c7a0800000000000000
+      internalID: -6356341806152497671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_2
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 515
+        width: 379
+        height: 325
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4b368e14bc4db30800000000000000
+      internalID: 4311294227232568561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_3
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 693
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66490cff2b265eef0800000000000000
+      internalID: -79548897474603930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_4
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 531
+        width: 381
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7ce15c566c3ee20800000000000000
+      internalID: 3378762285859129285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_5
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 702
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe8b286bfc667990800000000000000
+      internalID: -7388598311614443842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_6
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 693
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69977ce63bf57c490800000000000000
+      internalID: -7726101411468445290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_7
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 677
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f181d82cfbbc6efb0800000000000000
+      internalID: -4618780343358646241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_8
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 679
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c4488e1ddeff7e0800000000000000
+      internalID: -1729402246082048976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_9
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 684
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56506486fbc92800800000000000000
+      internalID: 588225485991859807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_10
+      rect:
+        serializedVersion: 2
+        x: 1732
+        y: 677
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8c5c622b359a550800000000000000
+      internalID: 6172556788907755760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_11
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 662
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab52af31dc4a4f70800000000000000
+      internalID: 9172228052692917153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_12
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 652
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c410507a4d4db67e0800000000000000
+      internalID: -1771088018639879860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_13
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 666
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4206ce0dd5338afd0800000000000000
+      internalID: -2330556329134104540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_14
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 668
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8b20f9202ceb550800000000000000
+      internalID: 6178589055312378068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 648
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f742555a21d5c4170800000000000000
+      internalID: 8164002559180481663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_16
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 487
+        width: 135
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332f20c38a35a4e20800000000000000
+      internalID: 3335570456047710771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_17
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 488
+        width: 136
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb1a04e027e706f0800000000000000
+      internalID: -718351487091467329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_18
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 79
+        width: 377
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcd396a3c42b2bd0800000000000000
+      internalID: -2653987132672844558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_19
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 251
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c011bfcfb15e24b0800000000000000
+      internalID: -5463339413688741689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_20
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 242
+        width: 30
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e302bd5ffab09c3c0800000000000000
+      internalID: -4338923915622801346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_21
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 48
+        width: 385
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b8fb002c4f4a360800000000000000
+      internalID: 7180132820008798999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_22
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 47
+        width: 382
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb282f1a6640b23e0800000000000000
+      internalID: -2077561964251151681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_23
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 50
+        width: 382
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611499e80ec6b1000800000000000000
+      internalID: 7719536092070166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_24
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 226
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d007a9ccedb1eb0800000000000000
+      internalID: -4747956411786326753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_25
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 236
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699ed1a4dab3bb640800000000000000
+      internalID: 5096733018758703510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_26
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 234
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f83e5dec8393500800000000000000
+      internalID: 376394504865025948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_27
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 236
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d7e60d2bb11ab00800000000000000
+      internalID: 837981460482653513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_28
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 221
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc9c10681781d2e0800000000000000
+      internalID: -2102751012243858178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_29
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 208
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816869787b4091be0800000000000000
+      internalID: -1506167414078405096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_30
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 218
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae02f2f4d839d9420800000000000000
+      internalID: 2638427191837139178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_31
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 205
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9335e358effb63b0800000000000000
+      internalID: -5518035545107385443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_32
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 222
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7141efcac80b45b0800000000000000
+      internalID: -5383199262427233923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_33
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 208
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8277f837562e0240800000000000000
+      internalID: 4759784012236944013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratoncito_bolsita_alpha_real_34
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 49
+        width: 132
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5704bddb6fc07160800000000000000
+      internalID: 7021339881258616667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ratoncito_bolsita_alpha_real_0: 6812112011488017556
+      ratoncito_bolsita_alpha_real_1: -6356341806152497671
+      ratoncito_bolsita_alpha_real_10: 6172556788907755760
+      ratoncito_bolsita_alpha_real_11: 9172228052692917153
+      ratoncito_bolsita_alpha_real_12: -1771088018639879860
+      ratoncito_bolsita_alpha_real_13: -2330556329134104540
+      ratoncito_bolsita_alpha_real_14: 6178589055312378068
+      ratoncito_bolsita_alpha_real_15: 8164002559180481663
+      ratoncito_bolsita_alpha_real_16: 3335570456047710771
+      ratoncito_bolsita_alpha_real_17: -718351487091467329
+      ratoncito_bolsita_alpha_real_18: -2653987132672844558
+      ratoncito_bolsita_alpha_real_19: -5463339413688741689
+      ratoncito_bolsita_alpha_real_2: 4311294227232568561
+      ratoncito_bolsita_alpha_real_20: -4338923915622801346
+      ratoncito_bolsita_alpha_real_21: 7180132820008798999
+      ratoncito_bolsita_alpha_real_22: -2077561964251151681
+      ratoncito_bolsita_alpha_real_23: 7719536092070166
+      ratoncito_bolsita_alpha_real_24: -4747956411786326753
+      ratoncito_bolsita_alpha_real_25: 5096733018758703510
+      ratoncito_bolsita_alpha_real_26: 376394504865025948
+      ratoncito_bolsita_alpha_real_27: 837981460482653513
+      ratoncito_bolsita_alpha_real_28: -2102751012243858178
+      ratoncito_bolsita_alpha_real_29: -1506167414078405096
+      ratoncito_bolsita_alpha_real_3: -79548897474603930
+      ratoncito_bolsita_alpha_real_30: 2638427191837139178
+      ratoncito_bolsita_alpha_real_31: -5518035545107385443
+      ratoncito_bolsita_alpha_real_32: -5383199262427233923
+      ratoncito_bolsita_alpha_real_33: 4759784012236944013
+      ratoncito_bolsita_alpha_real_34: 7021339881258616667
+      ratoncito_bolsita_alpha_real_4: 3378762285859129285
+      ratoncito_bolsita_alpha_real_5: -7388598311614443842
+      ratoncito_bolsita_alpha_real_6: -7726101411468445290
+      ratoncito_bolsita_alpha_real_7: -4618780343358646241
+      ratoncito_bolsita_alpha_real_8: -1729402246082048976
+      ratoncito_bolsita_alpha_real_9: 588225485991859807
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
