@@ -5078,6 +5078,112 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9f2a224f52d445b44b65ed62fd70aae0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TutorialManager
+  panelDialogo: {fileID: 662946765}
+  textoNombrePersonaje: {fileID: 1750837502}
+  textoDialogo: {fileID: 80361331}
+  botonSiguiente: {fileID: 1272065087}
+  retratoBen: {fileID: 1574409298}
+  retratoHada: {fileID: 2137491190}
+  personajeBenEnEscena: {fileID: 0}
+  recipeManager: {fileID: 1949241330}
+  ratonesManager: {fileID: 1172877597}
+  pocionTerminadaParaEntregar: {fileID: 0}
+  pasos:
+  - hablante: 1
+    mensaje: "Hola! Hoy es un gran dia para abrir nuestra tienda de pociones, no
+      Bonnie?! \xBFVerdad Ben?"
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: Si, algo asi. Hoy es un dia importante. Bonnie pon atencion que ahora
+      te diremos como va estar la jornada durante el dia va?
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: 'Aww, Ben no la pongas nerviosa, hoy es el primer dia apenas. Deja que
+      se familiarise primero con las resetas y que aprenda poco a poco.  '
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: "Cierto...Perdon Bonnie. Bueno si es asi empecemos con el Grimonio de
+      Resetas que compraste en el Mercado Magico Petunia. \xBFBonnie puede tomarlo
+      porfavor? \n\n(Haz click sobre el Grimonio) "
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: ".............\n\n "
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: Petunia....
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: "\xBFSi, Ben?"
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: "\xA1\xBFPuedes decirme porque el Grimonio tiene borrosos los ingredientes?!,
+      \xBFDe donde rayos sacaste este libro?! "
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: "Era de segunda mano, no alcanzo para uno nuevo.  \xBFPero al  menos
+      la tapa esta linda no?"
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: "Pero si teniamos 100 monedas de oro, \xA1\xBFy el resto de nuestro
+      presupuesto?!"
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: "Se fue en los ingredientes, \xBFNo haz visto en cuanto esta el kilo
+      de bellotas?"
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: Buen punto, eso significa que hay que cuidar muy bien los ingredientes,
+      asi que Bonnie hay que tener cuidado con los ingredientes al gastarlos y usarlos
+      va? mas tarde iremos a recolectar mas en el bosque. Por mientras trata de preparar
+      una pocion, Para practicar prepara el pedido que dejare por la ventana.(Pica
+      la orden de Ben y entra al grimonio, ve la receta y por medio de las siluetas
+      en orden especifico arrastra los ingredientes al caldero sin soltarlos))
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: "Con cuidado, si lo sueltas por accidnete antes de dejarlo en el caldero
+      lo desperdicias, ademas de eso procura colocar en el orden correcto los ingredientes
+      oh se hechara a perder la posi\xF3n y tendras que limpiar el caldero para poder
+      continuar "
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: Muy bien! ahora que esta lista la recesta, calietala, revulevela y sirvela
+      para que quede lista! (Pica el caldero para cimenzar a preparar la pocion,
+      da click cuando el cucharon este sobre la zona morada en el momento correcto
+      para preparar la pocion correctamente )
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: Bien hecho Bonnie, pero ten cuidado, si te pasas demas den alguno de
+      los pasos puedes hecharla a perder y tener que inicuair denuevo. Ya que esta
+      lista arrastrala a la zona de entrega va?  (Pica la pocion y mantela arrastrada
+      hasta la zona de entrega de pedidos)
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: 'Excelente Bonnie! Cuando dejes hay las pociones, Pistache el buho de
+      Ben llevara el pedido con su cliente. Ya cuando abramos Nuez mi linda Buho
+      se encargara de traer los pedidos de nuevos clientes.  '
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: "Hey que es eso?! Ratas?!...ah no son ratones...Ratones Ladrones?! como
+      se metieron aqui?! No dejes que se lleven los ingredientes! (\xA1Pica a los
+      ratones para que no se roben los ingredientes antes de que escapen!)"
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: 'Esos pillos, Tendremos que cuidarnos de ellos en lo que veo como alejarlos.
+      Creo que deberas estar al pendiente de que no se lleven las csas minetra atiendes
+      los pedidos. '
+    condicionAvance: 0
+  - hablante: 1
+    mensaje: 'Si, bunueo Bonnie, de hay en fuera creo que eso es todo! No deben de
+      tardar en llagar los pedidos de los clientes. Guarde unos cuantos ingredientes
+      para que tengas llena la repisa.   Algo mas que quieras decir antes de empezar
+      Ben?  '
+    condicionAvance: 0
+  - hablante: 0
+    mensaje: 'Si una cosa mas, los clientes tiene a cansarse si los dejas esperando
+      demasiado oh no preparas las pocines a tiempo, debes de ser rapida y preparar
+      las pociones atiempo antes de que el cliente cancele su pedido. '
+    condicionAvance: 0
+  escenaNivel1: JuegoPrincipal
 --- !u!1 &1097273401
 GameObject:
   m_ObjectHideFlags: 0
