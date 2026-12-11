@@ -6,19 +6,46 @@ public class GameTimer : MonoBehaviour
     [Header("Configuración del Tiempo")]
     public float tiempoRestante = 180f; // 3 minutos exactos (180 segundos)
     private bool tiempoCorriendo = false;
+    private bool cronometroIniciadoAlMenosUnaVez = false;
 
     [Header("UI del Cronómetro")]
     public TextMeshProUGUI textoCronometro; // Arrastra aquí el Texto UI del cronómetro
 
-    public void IniciarCronometro()
+    [Header("Conexión con Objetivos del Nivel")]
+    public NivelObjetivosManager objetivosManager;
+
+    void Start()
     {
-        if (DatosJuego.partidaIniciada)
+        if (objetivosManager == null)
+            objetivosManager = Object.FindFirstObjectByType<NivelObjetivosManager>();
+
+        if (DatosJuego.partidaIniciada && DatosJuego.tiempoRestanteGuardado > 0f)
         {
             tiempoRestante = DatosJuego.tiempoRestanteGuardado;
         }
 
+        tiempoCorriendo = false;
+        ActualizarTextoCronometro(tiempoRestante);
+    }
+
+    public void IniciarCronometro()
+    {
+        if (!cronometroIniciadoAlMenosUnaVez)
+        {
+            if (DatosJuego.partidaIniciada && DatosJuego.tiempoRestanteGuardado > 0f)
+            {
+                tiempoRestante = DatosJuego.tiempoRestanteGuardado;
+            }
+            cronometroIniciadoAlMenosUnaVez = true;
+        }
+
         tiempoCorriendo = true;
         ActualizarTextoCronometro(tiempoRestante);
+    }
+
+    public void DetenerCronometro()
+    {
+        tiempoCorriendo = false;
     }
 
     public void GuardarTiempoEnDatosJuego()
@@ -28,35 +55,36 @@ public class GameTimer : MonoBehaviour
 
     void Update()
     {
-        if (tiempoCorriendo)
+        if (!tiempoCorriendo)
         {
-            if (tiempoRestante > 0)
+            if (objetivosManager != null && objetivosManager.CronometroActivo)
             {
-                // Resta el tiempo transcurrido por segundo
-                tiempoRestante -= Time.deltaTime;
-                ActualizarTextoCronometro(tiempoRestante);
+                IniciarCronometro();
             }
-            else
-            {
-                // El tiempo llegó a cero
-                tiempoRestante = 0;
-                tiempoCorriendo = false;
-                ActualizarTextoCronometro(tiempoRestante);
-                FinDelDia();
-            }
+            return;
+        }
+
+        if (tiempoRestante > 0f)
+        {
+            tiempoRestante -= Time.deltaTime;
+            ActualizarTextoCronometro(tiempoRestante);
+        }
+        else
+        {
+            tiempoRestante = 0f;
+            tiempoCorriendo = false;
+            ActualizarTextoCronometro(tiempoRestante);
+            FinDelDia();
         }
     }
 
     void ActualizarTextoCronometro(float tiempoEnSegundos)
     {
-        // Evita valores negativos en la UI
-        if (tiempoEnSegundos < 0) tiempoEnSegundos = 0;
+        if (tiempoEnSegundos < 0f) tiempoEnSegundos = 0f;
 
-        // Calcula minutos y segundos
-        int minutos = Mathf.FloorToInt(tiempoEnSegundos / 60);
-        int segundos = Mathf.FloorToInt(tiempoEnSegundos % 60);
+        int minutos = Mathf.FloorToInt(tiempoEnSegundos / 60f);
+        int segundos = Mathf.FloorToInt(tiempoEnSegundos % 60f);
 
-        // Actualiza el texto formateado (ejemplo: 03:00, 02:59)
         if (textoCronometro != null)
         {
             textoCronometro.text = string.Format("{0:00}:{1:00}", minutos, segundos);
@@ -66,6 +94,14 @@ public class GameTimer : MonoBehaviour
     void FinDelDia()
     {
         Debug.Log("¡Se acabó el tiempo! Fin de Nivel");
-        // Aquí activaremos el panel de resumen de ganancias finales
+        GuardarTiempoEnDatosJuego();
+
+        if (objetivosManager == null)
+            objetivosManager = Object.FindFirstObjectByType<NivelObjetivosManager>();
+
+        if (objetivosManager != null)
+        {
+            objetivosManager.EvaluarFinDeTiempo();
+        }
     }
 }

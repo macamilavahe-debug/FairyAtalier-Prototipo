@@ -57,8 +57,9 @@ public class OrderManager : MonoBehaviour
     public Sprite rostroRosaSerio;
     public Sprite rostroRosaEnojado;
 
-    [Header("Control del Tiempo y Monedas")]
+    [Header("Control del Tiempo, Monedas y Objetivos")]
     public GameTimer referenciaCronometro;
+    public NivelObjetivosManager objetivosManager;
     public TextMeshProUGUI textoMonedas;
     private int monedasJugador = 0;
 
@@ -72,14 +73,26 @@ public class OrderManager : MonoBehaviour
     private int siguientePedidoPorAsignar = 2;
 
     private bool cronometroIniciado = false;
+    private bool primerosPedidosLlamados = false;
+    private bool finDeClientesNotificado = false;
 
     void Start()
     {
         CargarClientes();
 
+        if (objetivosManager == null)
+        {
+            objetivosManager = Object.FindFirstObjectByType<NivelObjetivosManager>();
+        }
+
         if (pocionArrastrableEnCaldero == null)
         {
             pocionArrastrableEnCaldero = Object.FindFirstObjectByType<PocionArrastrableEntrega>();
+        }
+
+        if (objetivosManager != null)
+        {
+            objetivosManager.totalClientesDelDia = listaClientes.Count;
         }
 
         if (DatosJuego.volviendoDelMinijuego && DatosJuego.partidaIniciada)
@@ -107,9 +120,12 @@ public class OrderManager : MonoBehaviour
                     ActualizarSlotUI(listaClientes[indexClienteSlot2], barraPacienciaSlot2, imagenRostroSlot2, textoNombreSlot2);
             }
 
-            if (!DatosJuego.slot1ActivoGuardado && !DatosJuego.slot2ActivoGuardado)
+            primerosPedidosLlamados = DatosJuego.slot1ActivoGuardado || DatosJuego.slot2ActivoGuardado;
+
+            if (!primerosPedidosLlamados)
             {
                 Invoke(nameof(LlegadaPrimerosPedidos), 5f);
+                primerosPedidosLlamados = true;
             }
 
             if (referenciaCronometro != null && !cronometroIniciado)
@@ -155,7 +171,6 @@ public class OrderManager : MonoBehaviour
             if (slotPedido2 != null) slotPedido2.SetActive(false);
 
             ActualizarTextoMonedas();
-            Invoke(nameof(LlegadaPrimerosPedidos), 5f);
         }
     }
 
@@ -262,18 +277,20 @@ public class OrderManager : MonoBehaviour
 
     void LlegadaPrimerosPedidos()
     {
-        Debug.Log("Han pasado 5 segundos: ¡Aparecen los pedidos iniciales!");
+        Debug.Log("¡Aparecen los pedidos iniciales!");
 
         if (slotPedido1 != null && listaClientes.Count > indexClienteSlot1)
         {
             slotPedido1.SetActive(true);
             listaClientes[indexClienteSlot1].clienteActivo = true;
+            ActualizarSlotUI(listaClientes[indexClienteSlot1], barraPacienciaSlot1, imagenRostroSlot1, textoNombreSlot1);
         }
 
         if (slotPedido2 != null && listaClientes.Count > indexClienteSlot2)
         {
             slotPedido2.SetActive(true);
             listaClientes[indexClienteSlot2].clienteActivo = true;
+            ActualizarSlotUI(listaClientes[indexClienteSlot2], barraPacienciaSlot2, imagenRostroSlot2, textoNombreSlot2);
         }
 
         if (referenciaCronometro != null && !cronometroIniciado)
@@ -285,6 +302,23 @@ public class OrderManager : MonoBehaviour
 
     void Update()
     {
+        if (!primerosPedidosLlamados)
+        {
+            if (objetivosManager != null)
+            {
+                if (objetivosManager.CronometroActivo)
+                {
+                    primerosPedidosLlamados = true;
+                    LlegadaPrimerosPedidos();
+                }
+            }
+            else
+            {
+                primerosPedidosLlamados = true;
+                Invoke(nameof(LlegadaPrimerosPedidos), 5f);
+            }
+        }
+
         if (indexClienteSlot1 < listaClientes.Count && listaClientes[indexClienteSlot1].clienteActivo)
         {
             if (listaClientes[indexClienteSlot1].tiempoRestantePaciencia > 0)
@@ -295,7 +329,7 @@ public class OrderManager : MonoBehaviour
             else
             {
                 Debug.Log("¡El cliente del Slot 1 se fue molesto!");
-                AvanzarSiguienteCliente(1);
+                AvanzarSiguienteCliente(1, fueAtendido: false);
             }
         }
 
@@ -309,9 +343,11 @@ public class OrderManager : MonoBehaviour
             else
             {
                 Debug.Log("¡El cliente del Slot 2 se fue molesto!");
-                AvanzarSiguienteCliente(2);
+                AvanzarSiguienteCliente(2, fueAtendido: false);
             }
         }
+
+        VerificarFinDeTodosLosClientes();
     }
 
     void ActualizarSlotUI(DatosCliente cliente, Image barra, Image rostro, TextMeshProUGUI textoNombre)
@@ -344,9 +380,22 @@ public class OrderManager : MonoBehaviour
         }
     }
 
-    void AvanzarSiguienteCliente(int numeroSlot)
+    void AvanzarSiguienteCliente(int numeroSlot, bool fueAtendido)
     {
         CerrarPedido();
+
+        if (objetivosManager == null)
+        {
+            objetivosManager = Object.FindFirstObjectByType<NivelObjetivosManager>();
+        }
+
+        if (objetivosManager != null)
+        {
+            if (fueAtendido)
+                objetivosManager.RegistrarClienteAtendido();
+            else
+                objetivosManager.RegistrarClientePerdido();
+        }
 
         if (numeroSlot == 1)
         {
@@ -384,6 +433,30 @@ public class OrderManager : MonoBehaviour
             else
             {
                 if (slotPedido2 != null) slotPedido2.SetActive(false);
+            }
+        }
+
+        VerificarFinDeTodosLosClientes();
+    }
+
+    void VerificarFinDeTodosLosClientes()
+    {
+        if (finDeClientesNotificado) return;
+        if (siguientePedidoPorAsignar < listaClientes.Count) return;
+
+        bool slot1Ocupado = indexClienteSlot1 < listaClientes.Count && listaClientes[indexClienteSlot1].clienteActivo;
+        bool slot2Ocupado = indexClienteSlot2 < listaClientes.Count && listaClientes[indexClienteSlot2].clienteActivo;
+
+        if (!slot1Ocupado && !slot2Ocupado)
+        {
+            finDeClientesNotificado = true;
+            if (objetivosManager == null)
+            {
+                objetivosManager = Object.FindFirstObjectByType<NivelObjetivosManager>();
+            }
+            if (objetivosManager != null)
+            {
+                objetivosManager.EvaluarResultadosNivel("¡Terminaron los pedidos del día!");
             }
         }
     }
@@ -431,13 +504,22 @@ public class OrderManager : MonoBehaviour
     {
         Debug.Log("Intentando entregar poción: " + pocionEntregada);
 
+        if (objetivosManager == null)
+        {
+            objetivosManager = Object.FindFirstObjectByType<NivelObjetivosManager>();
+        }
+
         if (indexClienteSlot1 < listaClientes.Count && listaClientes[indexClienteSlot1].clienteActivo &&
             listaClientes[indexClienteSlot1].pocionRequerida == pocionEntregada)
         {
             int totalGanado = CalcularGananciaPorPaciencia(listaClientes[indexClienteSlot1]);
             monedasJugador += totalGanado;
+            if (objetivosManager != null)
+            {
+                objetivosManager.RegistrarMonedasGanadas(totalGanado);
+            }
             ActualizarTextoMonedas();
-            AvanzarSiguienteCliente(1);
+            AvanzarSiguienteCliente(1, fueAtendido: true);
             return;
         }
 
@@ -446,8 +528,12 @@ public class OrderManager : MonoBehaviour
         {
             int totalGanado = CalcularGananciaPorPaciencia(listaClientes[indexClienteSlot2]);
             monedasJugador += totalGanado;
+            if (objetivosManager != null)
+            {
+                objetivosManager.RegistrarMonedasGanadas(totalGanado);
+            }
             ActualizarTextoMonedas();
-            AvanzarSiguienteCliente(2);
+            AvanzarSiguienteCliente(2, fueAtendido: true);
             return;
         }
 

@@ -25,6 +25,10 @@ public static class DatosJuego
     public static float pacienciaSlot1Guardada = 55f;
     public static float pacienciaSlot2Guardada = 55f;
 
+    public static int monedasObjetivoGuardadas = 0;
+    public static int clientesAtendidosGuardados = 0;
+    public static int clientesPerdidosGuardados = 0;
+
     public static float tiempoRestanteGuardado = 180f;
 
     public static void ReiniciarDatosPartida()
@@ -49,6 +53,10 @@ public static class DatosJuego
         slot2ActivoGuardado = false;
         pacienciaSlot1Guardada = 55f;
         pacienciaSlot2Guardada = 55f;
+
+        monedasObjetivoGuardadas = 0;
+        clientesAtendidosGuardados = 0;
+        clientesPerdidosGuardados = 0;
 
         tiempoRestanteGuardado = 180f;
     }

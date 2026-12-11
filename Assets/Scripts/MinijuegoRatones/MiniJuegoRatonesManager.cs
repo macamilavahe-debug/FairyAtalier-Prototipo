@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class MiniJuegoRatonesManager : MonoBehaviour
 {
+    public static bool eventoRatonesYaDisparadoEnPartida = false;
+
     [Header("Ventana / Contenedor del Minijuego")]
     [Tooltip("Arrastra aquí el GameObject padre MiniJuegoRatones")]
     public GameObject contenedorMiniJuego;
@@ -28,7 +30,6 @@ public class MiniJuegoRatonesManager : MonoBehaviour
 
     [Header("Tiempo de Activación (1:30 = 90s restantes)")]
     public float segundosRestantesParaActivar = 90f;
-    public bool yaSeActivoEnPartida = false;
 
     [Header("Penalización")]
     public string ingredienteAPenalizar = "Bellotas";
@@ -38,6 +39,7 @@ public class MiniJuegoRatonesManager : MonoBehaviour
     private bool huboEscapeSinAtrapar = false;
     private int ratonesEnPantalla = 0;
     private RatonCorredor ultimoRatonLanzado;
+    private Coroutine rutinaEventoActual;
 
     void Start()
     {
@@ -56,12 +58,12 @@ public class MiniJuegoRatonesManager : MonoBehaviour
 
     void Update()
     {
-        if (yaSeActivoEnPartida || eventoActivo || gameTimer == null) return;
+        if (eventoRatonesYaDisparadoEnPartida || eventoActivo || gameTimer == null) return;
 
         // En GameTimer el tiempo baja desde 180s hacia 0s; 01:30 equivale a 90 segundos restantes
         if (gameTimer.tiempoRestante <= segundosRestantesParaActivar && gameTimer.tiempoRestante > 0f)
         {
-            yaSeActivoEnPartida = true;
+            eventoRatonesYaDisparadoEnPartida = true;
             IniciarMiniJuegoRatones();
         }
     }
@@ -70,6 +72,7 @@ public class MiniJuegoRatonesManager : MonoBehaviour
     {
         if (eventoActivo) return;
 
+        eventoRatonesYaDisparadoEnPartida = true;
         eventoActivo = true;
         huboEscapeSinAtrapar = false;
         ratonesEnPantalla = 0;
@@ -81,7 +84,13 @@ public class MiniJuegoRatonesManager : MonoBehaviour
         }
 
         Debug.Log("[MiniJuegoRatones] ¡Comienza el evento de ratones! Atrápalos antes de que escapen.");
-        StartCoroutine(RutinaEventoRatones());
+
+        if (rutinaEventoActual != null)
+        {
+            StopCoroutine(rutinaEventoActual);
+        }
+
+        rutinaEventoActual = StartCoroutine(RutinaEventoRatones());
     }
 
     private IEnumerator RutinaEventoRatones()
@@ -103,7 +112,6 @@ public class MiniJuegoRatonesManager : MonoBehaviour
             yield return null;
         }
 
-        // Espera un breve margen por si un ratón recién lanzado termina de cruzar
         float margenEspera = 1.2f;
         while (margenEspera > 0f && ratonesEnPantalla > 0)
         {
@@ -147,7 +155,6 @@ public class MiniJuegoRatonesManager : MonoBehaviour
 
         if (libres.Count == 0) return null;
 
-        // Si hay más de un ratón libre, evita repetir exactamente el mismo de la vez anterior
         if (libres.Count > 1 && ultimoRatonLanzado != null)
         {
             libres.Remove(ultimoRatonLanzado);
@@ -174,8 +181,8 @@ public class MiniJuegoRatonesManager : MonoBehaviour
     private void FinalizarMiniJuegoRatones()
     {
         eventoActivo = false;
+        rutinaEventoActual = null;
 
-        // Si quedó algún ratón activo al terminar la ventana, cuenta como escapado
         if (ratonesEnPantalla > 0)
         {
             huboEscapeSinAtrapar = true;
@@ -207,5 +214,10 @@ public class MiniJuegoRatonesManager : MonoBehaviour
         {
             contenedorMiniJuego.SetActive(false);
         }
+    }
+
+    public static void ReiniciarEstadoEvento()
+    {
+        eventoRatonesYaDisparadoEnPartida = false;
     }
 }
