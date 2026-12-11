@@ -61,7 +61,7 @@ public class TutorialManager : MonoBehaviour
     public MiniJuegoRatonesManager ratonesManager;
     public GameObject panelGrimonio;
     public GameObject pocionTerminadaParaEntregar;
-    [Tooltip("Objeto de la zona de entrega en la escena (opcional, para detectar entrega directa en tutorial).")]
+    [Tooltip("Objeto de la zona de entrega en la escena (para detectar entrega directa en tutorial).")]
     public Transform zonaEntregaPedidos;
     [Tooltip("Sprite de respaldo por si al volver del caldero Pocion_Arrastrable aparece sin sprite.")]
     public Sprite spritePocionTutorial;
@@ -71,6 +71,8 @@ public class TutorialManager : MonoBehaviour
     public int ingredientesMinimosPrueba = 2;
     [Tooltip("Distancia máxima a la zona de entrega para dar por entregada la poción al soltar el clic.")]
     public float distanciaEntregaTutorial = 1.8f;
+    [Tooltip("Segundos de espera al entrar al paso de ratones para leer el mensaje antes de iniciar.")]
+    public float segundosEsperaRatones = 2.5f;
 
     [Header("Guion del Tutorial")]
     public List<PasoTutorial> pasos = new List<PasoTutorial>();
@@ -84,6 +86,8 @@ public class TutorialManager : MonoBehaviour
     private bool ratonesYaLanzadosEnTutorial = false;
     private bool grimonioAbiertoEnTutorial = false;
     private bool pedidoRevisadoEnTutorial = false;
+    private bool pocionListaParaEntregarEnTutorial = false;
+    private float temporizadorRatones = 0f;
 
     void Start()
     {
@@ -107,7 +111,6 @@ public class TutorialManager : MonoBehaviour
         if (tarjetaPedidoGrande != null)
             tarjetaPedidoGrande.SetActive(false);
 
-        // Detecta si regresamos del minijuego del caldero por cualquiera de las banderas
         bool regresoDelCaldero = esperandoRetornoCaldero ||
                                  DatosJuego.volviendoDelCalderoEnTutorial ||
                                  (DatosJuego.volviendoDelMinijuego && DatosJuego.pocionTerminadaConExito);
@@ -122,6 +125,7 @@ public class TutorialManager : MonoBehaviour
             if (pedidoBenEnEscena != null)
                 pedidoBenEnEscena.SetActive(true);
 
+            pocionListaParaEntregarEnTutorial = false;
             BuscarYMostrarPaso(TipoPasoTutorial.EntregarPocionABen);
             Invoke(nameof(ActivarPocionTutorial), 0.1f);
             return;
@@ -141,6 +145,7 @@ public class TutorialManager : MonoBehaviour
         if (pocionTerminadaParaEntregar == null) return;
 
         pocionTerminadaParaEntregar.SetActive(true);
+        pocionListaParaEntregarEnTutorial = true;
 
         SpriteRenderer sr = pocionTerminadaParaEntregar.GetComponent<SpriteRenderer>();
         if (sr != null && sr.sprite == null && spritePocionTutorial != null)
@@ -212,10 +217,11 @@ public class TutorialManager : MonoBehaviour
                 break;
 
             case TipoPasoTutorial.EntregarPocionABen:
-                if (pocionTerminadaParaEntregar != null)
+                if (pocionListaParaEntregarEnTutorial && pocionTerminadaParaEntregar != null)
                 {
                     if (!pocionTerminadaParaEntregar.activeInHierarchy)
                     {
+                        pocionListaParaEntregarEnTutorial = false;
                         esperandoAccionJugador = false;
                         AvanzarAlSiguientePaso();
                     }
@@ -224,6 +230,7 @@ public class TutorialManager : MonoBehaviour
                         float dist = Vector2.Distance(pocionTerminadaParaEntregar.transform.position, zonaEntregaPedidos.position);
                         if (dist <= distanciaEntregaTutorial)
                         {
+                            pocionListaParaEntregarEnTutorial = false;
                             pocionTerminadaParaEntregar.SetActive(false);
                             esperandoAccionJugador = false;
                             AvanzarAlSiguientePaso();
@@ -235,8 +242,12 @@ public class TutorialManager : MonoBehaviour
             case TipoPasoTutorial.EspantarRatonesPrueba:
                 if (!ratonesYaLanzadosEnTutorial && ratonesManager != null)
                 {
-                    ratonesYaLanzadosEnTutorial = true;
-                    ratonesManager.IniciarMiniJuegoRatones();
+                    temporizadorRatones += Time.deltaTime;
+                    if (temporizadorRatones >= segundosEsperaRatones)
+                    {
+                        ratonesYaLanzadosEnTutorial = true;
+                        ratonesManager.IniciarMiniJuegoRatones();
+                    }
                 }
                 else if (ratonesYaLanzadosEnTutorial && ratonesManager != null &&
                          ratonesManager.contenedorMiniJuego != null &&
@@ -277,6 +288,12 @@ public class TutorialManager : MonoBehaviour
         {
             esperandoRetornoCaldero = true;
             DatosJuego.volviendoDelCalderoEnTutorial = true;
+        }
+
+        if (paso.condicionAvance == TipoPasoTutorial.EspantarRatonesPrueba)
+        {
+            ratonesYaLanzadosEnTutorial = false;
+            temporizadorRatones = 0f;
         }
 
         esperandoAccionJugador = paso.condicionAvance != TipoPasoTutorial.SoloDialogo &&
@@ -359,6 +376,8 @@ public class TutorialManager : MonoBehaviour
                     "¡Esa no es la " + nombrePocionPedida + " que te pedí! Revisa tu pedido y prepárala bien.");
                 return;
             }
+
+            pocionListaParaEntregarEnTutorial = false;
 
             if (pocionTerminadaParaEntregar != null)
                 pocionTerminadaParaEntregar.SetActive(false);
