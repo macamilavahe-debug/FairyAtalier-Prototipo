@@ -78,7 +78,7 @@ public class TutorialManager : MonoBehaviour
     public List<PasoTutorial> pasos = new List<PasoTutorial>();
 
     [Header("Escena Siguiente")]
-    public string escenaNivel1 = "JuegoPrincipal";
+    public string escenaNivel1 = "JuegoPrincipalNivel1";
 
     private int indicePasoActual = 0;
     private bool esperandoAccionJugador = false;
@@ -414,6 +414,9 @@ public class TutorialManager : MonoBehaviour
 
     public void IrAlNivel1()
     {
+        SeleccionNivelesManager.MarcarTutorialNivel1Completado();
+        MenuInicioManager.MarcarProgresoEscena(escenaNivel1, false);
+
         esperandoRetornoCaldero = false;
         DatosJuego.escenaRetornoMinijuego = escenaNivel1;
         DatosJuego.inventarioInicializado = false;
