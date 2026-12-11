@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class SeleccionNivelesManager : MonoBehaviour
 {
     [Header("Escenas")]
+    public string escenaPantallaInicio = "PantallaDeInicio";
     public string escenaTutorialNivel1 = "TutorialNivel1";
     public string escenaNivel1 = "JuegoPrincipalNivel1";
 
@@ -13,6 +14,7 @@ public class SeleccionNivelesManager : MonoBehaviour
     public Button[] botonesNivelesBloqueados;
 
     [Header("Botones y Paneles Extra (Opcional)")]
+    public Button botonVolverInicio;
     public Button botonOpciones;
     public GameObject panelOpciones;
 
@@ -29,6 +31,12 @@ public class SeleccionNivelesManager : MonoBehaviour
         {
             botonNivel1.onClick.RemoveAllListeners();
             botonNivel1.onClick.AddListener(IniciarNivel1);
+        }
+
+        if (botonVolverInicio != null)
+        {
+            botonVolverInicio.onClick.RemoveAllListeners();
+            botonVolverInicio.onClick.AddListener(VolverAPantallaInicio);
         }
 
         if (botonOpciones != null)
@@ -76,6 +84,12 @@ public class SeleccionNivelesManager : MonoBehaviour
             MenuInicioManager.MarcarProgresoEscena(escenaNivel1, false);
             SceneManager.LoadScene(escenaNivel1);
         }
+    }
+
+    public void VolverAPantallaInicio()
+    {
+        MenuInicioManager.MarcarProgresoEscena(SceneManager.GetActiveScene().name, false);
+        SceneManager.LoadScene(escenaPantallaInicio);
     }
 
     public void AlternarOpciones()
