@@ -514,6 +514,10 @@ public class OrderManager : MonoBehaviour
         {
             int totalGanado = CalcularGananciaPorPaciencia(listaClientes[indexClienteSlot1]);
             monedasJugador += totalGanado;
+            if (MusicaManager.Instancia != null)
+            {
+                MusicaManager.Instancia.ReproducirMonedas();
+            }
             if (objetivosManager != null)
             {
                 objetivosManager.RegistrarMonedasGanadas(totalGanado);
@@ -528,6 +532,10 @@ public class OrderManager : MonoBehaviour
         {
             int totalGanado = CalcularGananciaPorPaciencia(listaClientes[indexClienteSlot2]);
             monedasJugador += totalGanado;
+            if (MusicaManager.Instancia != null)
+            {
+                MusicaManager.Instancia.ReproducirMonedas();
+            }
             if (objetivosManager != null)
             {
                 objetivosManager.RegistrarMonedasGanadas(totalGanado);
