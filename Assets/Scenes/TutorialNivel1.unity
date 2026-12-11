@@ -176,7 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2907527762936569676, guid: 785577d669ebb6544b442aa02363468d, type: 3}
+  m_Sprite: {fileID: 3427396665804657882, guid: 99743d9f2a59d7b4a81522f401727e97, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1110,7 +1110,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8978484315819371457, guid: cca04591c6cf1e544a350996fee5025a, type: 3}
+  m_Sprite: {fileID: 544535092756677482, guid: 8b6a4ffa3cb66cf409ef11a056a883c9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2699,7 +2699,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6380649761982473805, guid: 3c3c952060daef046b2c0a1a5f38f5e6, type: 3}
+  m_Sprite: {fileID: 5828069895666881746, guid: 7fef1242f81ed374f80c62b7d46f29e1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3481,7 +3481,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8868760556316649216, guid: 9330d7b3b97cbea4c9febd4722411e00, type: 3}
+  m_Sprite: {fileID: 3875801747858670013, guid: f9aa313d71e0cdf448cb61a23d9cc569, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3568,7 +3568,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -3097265341132383696, guid: ab0ab49520760fa4496669a568717f9a, type: 3}
+  m_Sprite: {fileID: -1365930380251925476, guid: e891bd8796514334d8d08ba110689f5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3587,8 +3587,8 @@ Transform:
   m_GameObject: {fileID: 709705911}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.72573996, y: -2.89755, z: 0}
-  m_LocalScale: {x: 2.1231706, y: 1.2815946, z: 1}
+  m_LocalPosition: {x: 0.72573996, y: -3.6271, z: 0}
+  m_LocalScale: {x: 1.0905267, y: 0.9090009, z: 0.5136312}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 951190963}
@@ -3662,17 +3662,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.029087067, y: 0.50018704}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.34, y: 4}
+    oldSize: {x: 6.66, y: 5.82}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 3.34, y: 4}
+  m_Size: {x: 6.500889, y: 5.000374}
   m_EdgeRadius: 0
 --- !u!1 &713335857
 GameObject:
@@ -5208,7 +5208,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3975586642241502539, guid: 9b110705948ea1d4cae1af1f5e614565, type: 3}
+  m_Sprite: {fileID: 961719628852676792, guid: 728781be6dfc5504695637808e88a611, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5964,7 +5964,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 5828069895666881746, guid: 7fef1242f81ed374f80c62b7d46f29e1, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
